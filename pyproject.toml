@@ -1,0 +1,18 @@
+[project]
+name = "polly-llm"
+version = "0.1.0"
+description = "自己动手训练大模型"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "GPL-3.0-only"
+dependencies = [
+    "python-dotenv",
+    "torch",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["polly_llm*"]
