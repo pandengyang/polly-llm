@@ -3,14 +3,17 @@
 ## Project
 
 `polly-llm` is the companion code for the book 《自己动手训练大模型》. The earlier articles don't
-need companion code, so the repo has a single code package: `ch16`. It is a **uv workspace**: the
-root `pyproject.toml` declares the workspace members (`[tool.uv.workspace]`), `ch16/` is an
-independent installable package with its own `pyproject.toml`, and the workspace shares a single
-root `.venv` and a single root `uv.lock`.
+need companion code, so code starts later; the repo currently has chapter packages `ch16`–`ch19`.
+It is a **uv workspace**: the root `pyproject.toml` declares the workspace members
+(`[tool.uv.workspace]`), each `chX/` is an independent installable package with its own
+`pyproject.toml`, and the workspace shares a single root `.venv` and a single root `uv.lock`.
 
 | Dir | Distribution == import package | State |
 | --- | --- | --- |
 | `ch16/` | `polly_llm_ch16` | empty scaffold (`src/polly_llm_ch16/__init__.py` only) |
+| `ch17/` | `polly_llm_ch17` | empty scaffold (`src/polly_llm_ch17/__init__.py` only) |
+| `ch18/` | `polly_llm_ch18` | empty scaffold (`src/polly_llm_ch18/__init__.py` only) |
+| `ch19/` | `polly_llm_ch19` | empty scaffold (`src/polly_llm_ch19/__init__.py` only) |
 
 ## Layout & naming (easy to get wrong)
 
