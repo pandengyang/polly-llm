@@ -28,6 +28,10 @@ root `.venv` and a single root `uv.lock`.
   --all-packages` at the repo root: it creates the shared `.venv` and installs all members
   editable, with one lockfile at the root (`uv.lock`). Do not run `pip`, and do not create
   per-project venvs/locks.
+- `torch` and `python-dotenv` are **common dependencies**: every chapter project declares them in
+  its own `pyproject.toml` (uv workspaces don't inherit deps across members). The PyTorch CUDA
+  index is configured once at the workspace root (`[tool.uv.sources]` + `[[tool.uv.index]]`), so
+  all members resolve `torch` to the CUDA build.
 - Run code with `uv run ...` from the root, e.g. `uv run python -c "import polly_llm_ch16"`.
 - There is a single `.env.example` at the repo root (not per project). Copy it to root `.env`; it
   holds the seven model hyperparameters (`VOCAB_SIZE`, `CONTEXT_LENGTH`, `EMBEDDING_DIM`, `NUM_HEADS`,
