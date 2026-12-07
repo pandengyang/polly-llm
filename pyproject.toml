@@ -1,5 +1,5 @@
 [tool.uv.workspace]
-members = ["ch16", "ch17", "ch18", "ch19"]
+members = ["ch16", "ch17", "ch18", "ch19", "ch20"]
 
 # torch 是公共依赖，CUDA 源在此统一配置，对全体成员生效。
 [tool.uv.sources]
