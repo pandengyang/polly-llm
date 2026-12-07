@@ -9,6 +9,9 @@ members = [
     "polly-llm-ch18",
     "polly-llm-ch19",
     "polly-llm-ch20",
+    "polly-llm-ch22",
+    "polly-llm-ch27",
+    "polly-llm-ch28",
 ]
 
 [[package]]
@@ -467,6 +470,51 @@ requires-dist = [
 name = "polly-llm-ch20"
 version = "0.1.0"
 source = { editable = "ch20" }
+dependencies = [
+    { name = "python-dotenv" },
+    { name = "torch" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "python-dotenv" },
+    { name = "torch", index = "https://download.pytorch.org/whl/cu130" },
+]
+
+[[package]]
+name = "polly-llm-ch22"
+version = "0.1.0"
+source = { editable = "ch22" }
+dependencies = [
+    { name = "python-dotenv" },
+    { name = "torch" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "python-dotenv" },
+    { name = "torch", index = "https://download.pytorch.org/whl/cu130" },
+]
+
+[[package]]
+name = "polly-llm-ch27"
+version = "0.1.0"
+source = { editable = "ch27" }
+dependencies = [
+    { name = "python-dotenv" },
+    { name = "torch" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "python-dotenv" },
+    { name = "torch", index = "https://download.pytorch.org/whl/cu130" },
+]
+
+[[package]]
+name = "polly-llm-ch28"
+version = "0.1.0"
+source = { editable = "ch28" }
 dependencies = [
     { name = "python-dotenv" },
     { name = "torch" },
