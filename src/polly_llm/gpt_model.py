@@ -4,6 +4,7 @@ import torch
 import torch.nn as nn
 
 from .gelu import GELU
+from .multi_head_attention import MultiHeadAttention
 
 
 class GPTModel(nn.Module):
@@ -42,11 +43,11 @@ class TransformerBlock(nn.Module):
         super().__init__()
 
         self.att = MultiHeadAttention(
-            d_in=int(os.environ["EMBEDDING_DIM"]),
-            d_out=int(os.environ["EMBEDDING_DIM"]),
+            dim_in=int(os.environ["EMBEDDING_DIM"]),
+            dim_out=int(os.environ["EMBEDDING_DIM"]),
             context_length=int(os.environ["CONTEXT_LENGTH"]),
             num_heads=int(os.environ["NUM_HEADS"]),
-            drop_out=float(os.environ["DROPOUT"]),
+            dropout=float(os.environ["DROPOUT"]),
             qkv_bias=bool(int(os.environ["QKV_BIAS"])),
         )
 
