@@ -27,6 +27,10 @@ and the only `uv.lock`, and the importable package lives in the src layout at `s
   creates the `.venv` and installs `polly_llm` editable, with one lockfile at the root
   (`uv.lock`). Do not run `pip`, and do not create per-directory venvs/locks.
 - Run code with `uv run ...` from the root, e.g. `uv run python -c "import polly_llm"`.
+- Runnable entry points live in `scripts/` (not part of the package). `scripts/run_gpt.py`
+  calls `load_dotenv()`, builds the hyperparameters into a config dict, and instantiates
+  `GPTModel(config)`. Run it with `uv run python scripts/run_gpt.py` (needs a root `.env`;
+  copy `.env.example`). `GPTModel` and its submodules take this config dict, **not** `os.environ`.
 - There is a single `.env.example` at the repo root. Copy it to root `.env`; it holds the seven
   model hyperparameters (`VOCAB_SIZE`, `CONTEXT_LENGTH`, `EMBEDDING_DIM`, `NUM_HEADS`,
   `NUM_LAYERS`, `DROPOUT`, `QKV_BIAS`).

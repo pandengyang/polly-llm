@@ -1,6 +1,4 @@
-# PyTorch 主模块，用于构造张量并执行自动微分。
 import torch
-# nn 包含 Linear、Dropout 等神经网络层。
 import torch.nn as nn
 
 
