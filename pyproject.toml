@@ -1,7 +1,23 @@
-[tool.uv.workspace]
-members = ["ch16", "ch17", "ch18", "ch19", "ch20", "ch22", "ch27", "ch28"]
+[project]
+name = "polly_llm"
+version = "0.1.0"
+description = "自己动手训练大模型：配套代码"
+requires-python = ">=3.12"
+license = "GPL-3.0-only"
+dependencies = [
+    "python-dotenv",
+    "torch",
+]
 
-# torch 是公共依赖，CUDA 源在此统一配置，对全体成员生效。
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["polly_llm"]
+
+# torch 是 CUDA 公共依赖，源在此配置。
 [tool.uv.sources]
 torch = { index = "pytorch-cu130" }
 
