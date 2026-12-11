@@ -6,6 +6,7 @@ requires-python = ">=3.12"
 license = "GPL-3.0-only"
 dependencies = [
     "python-dotenv",
+    "tiktoken>=0.14.0",
     "torch",
 ]
 
