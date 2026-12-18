@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" font-family="sans-serif">
+  <rect width="720" height="420" fill="#ffffff"/>
+
+  <!-- 左图：L(p) -->
+  <text x="200" y="38" text-anchor="middle" font-size="15" fill="#222">L(p) = 120 · p⁷(1−p)³</text>
+  <line x1="70" y1="60" x2="70" y2="320" stroke="#666" stroke-width="1"/>
+  <line x1="70" y1="320" x2="330" y2="320" stroke="#666" stroke-width="1"/>
+  <polyline fill="none" stroke="#1f6feb" stroke-width="2"
+    points="70,250.7 96,211.1 122,165.4 148,120.4 174,85.8 200,72.2 226,87.5 252,133.1 278,199.4 304,266.7 330,310.2"/>
+  <!-- y 轴刻度 -->
+  <line x1="66" y1="227.1" x2="70" y2="227.1" stroke="#666"/>
+  <text x="62" y="231" text-anchor="end" font-size="11" fill="#666">0.1</text>
+  <line x1="66" y1="134.3" x2="70" y2="134.3" stroke="#666"/>
+  <text x="62" y="138" text-anchor="end" font-size="11" fill="#666">0.2</text>
+  <text x="62" y="323" text-anchor="end" font-size="11" fill="#666">0</text>
+  <text x="58" y="200" text-anchor="middle" font-size="12" fill="#333" transform="rotate(-90 58 200)">L(p)</text>
+  <!-- x 轴刻度 -->
+  <line x1="96" y1="320" x2="96" y2="325" stroke="#666"/>
+  <text x="96" y="338" text-anchor="middle" font-size="11" fill="#666">0.5</text>
+  <line x1="148" y1="320" x2="148" y2="325" stroke="#666"/>
+  <text x="148" y="338" text-anchor="middle" font-size="11" fill="#666">0.6</text>
+  <line x1="200" y1="320" x2="200" y2="325" stroke="#666"/>
+  <text x="200" y="338" text-anchor="middle" font-size="11" fill="#666">0.7</text>
+  <line x1="252" y1="320" x2="252" y2="325" stroke="#666"/>
+  <text x="252" y="338" text-anchor="middle" font-size="11" fill="#666">0.8</text>
+  <line x1="304" y1="320" x2="304" y2="325" stroke="#666"/>
+  <text x="304" y="338" text-anchor="middle" font-size="11" fill="#666">0.9</text>
+  <text x="330" y="360" text-anchor="middle" font-size="12" fill="#333">p</text>
+  <!-- 峰值 -->
+  <line x1="200" y1="60" x2="200" y2="320" stroke="#c00" stroke-width="1" stroke-dasharray="5 4"/>
+  <circle cx="200" cy="72.2" r="3.5" fill="#c00"/>
+  <text x="206" y="68" font-size="11" fill="#c00">p = 0.7</text>
+
+  <!-- 右图：ln L(p) -->
+  <text x="520" y="38" text-anchor="middle" font-size="15" fill="#222">ℓ(p) = ln L(p)</text>
+  <line x1="390" y1="60" x2="390" y2="320" stroke="#666" stroke-width="1"/>
+  <line x1="390" y1="320" x2="650" y2="320" stroke="#666" stroke-width="1"/>
+  <polyline fill="none" stroke="#0a8f4d" stroke-width="2"
+    points="390,160.7 416,128.2 442,102.8 468,84.3 494,72.9 520,68.7 546,73.4 572,89.1 598,120.8 624,179.8 650,302.6"/>
+  <!-- y 轴刻度 -->
+  <line x1="386" y1="117.8" x2="390" y2="117.8" stroke="#666"/>
+  <text x="382" y="121" text-anchor="end" font-size="11" fill="#666">−2</text>
+  <line x1="386" y1="190" x2="390" y2="190" stroke="#666"/>
+  <text x="382" y="193" text-anchor="end" font-size="11" fill="#666">−3</text>
+  <line x1="386" y1="262.2" x2="390" y2="262.2" stroke="#666"/>
+  <text x="382" y="265" text-anchor="end" font-size="11" fill="#666">−4</text>
+  <text x="378" y="200" text-anchor="middle" font-size="12" fill="#333" transform="rotate(-90 378 200)">ℓ(p)</text>
+  <!-- x 轴刻度 -->
+  <line x1="416" y1="320" x2="416" y2="325" stroke="#666"/>
+  <text x="416" y="338" text-anchor="middle" font-size="11" fill="#666">0.5</text>
+  <line x1="468" y1="320" x2="468" y2="325" stroke="#666"/>
+  <text x="468" y="338" text-anchor="middle" font-size="11" fill="#666">0.6</text>
+  <line x1="520" y1="320" x2="520" y2="325" stroke="#666"/>
+  <text x="520" y="338" text-anchor="middle" font-size="11" fill="#666">0.7</text>
+  <line x1="572" y1="320" x2="572" y2="325" stroke="#666"/>
+  <text x="572" y="338" text-anchor="middle" font-size="11" fill="#666">0.8</text>
+  <line x1="624" y1="320" x2="624" y2="325" stroke="#666"/>
+  <text x="624" y="338" text-anchor="middle" font-size="11" fill="#666">0.9</text>
+  <text x="650" y="360" text-anchor="middle" font-size="12" fill="#333">p</text>
+  <!-- 峰值 -->
+  <line x1="520" y1="60" x2="520" y2="320" stroke="#c00" stroke-width="1" stroke-dasharray="5 4"/>
+  <circle cx="520" cy="68.7" r="3.5" fill="#c00"/>
+  <text x="526" y="64" font-size="11" fill="#c00">p = 0.7</text>
+
+  <text x="360" y="400" text-anchor="middle" font-size="12" fill="#333">无论是否取对数，最高点都落在同一个 p = 0.7</text>
+</svg>
