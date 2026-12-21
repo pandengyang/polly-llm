@@ -223,3 +223,88 @@ print(z)
 ```
 
 多头注意力中，`view` 也常用于把特征维拆分成多个注意力头，例如将 `[批次, 词元, 特征维度]` 调整为 `[批次, 词元, 注意力头数, 每个头的维度]`；这要求特征维度能被头数整除。
+
+## flatten
+
+`Tensor.flatten(start_dim=0, end_dim=-1)` 用于把指定范围内的维度展平为一个维度，不增减张量中的元素。参数 `start_dim` 和 `end_dim` 分别指定展平的起始和结束维度，维度编号从 `0` 开始；省略参数时会展平全部维度：
+
+```python
+import torch
+
+x = torch.arange(1, 13).reshape(2, 2, 3)
+print(x)
+# tensor([[[ 1,  2,  3],
+#          [ 4,  5,  6]],
+#
+#         [[ 7,  8,  9],
+#          [10, 11, 12]]])
+print(x.shape)
+# torch.Size([2, 2, 3])
+
+print(x.flatten())
+# tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12])
+print(x.flatten().shape)
+# torch.Size([12])
+```
+
+展平时，元素仍按照原张量的逻辑顺序排列；上面的四个二维分片依次为：
+
+```text
+[1, 2, 3]
+[4, 5, 6]
+[7, 8,  9]
+[10, 11, 12]
+```
+
+若只想展平后两维并保留第 `0` 维，可以指定 `start_dim=1`：
+
+```python
+y = x.flatten(start_dim=1)
+print(y)
+# tensor([[ 1,  2,  3,  4,  5,  6],
+#         [ 7,  8,  9, 10, 11, 12]])
+print(y.shape)
+# torch.Size([2, 6])
+```
+
+也可以把第 `0` 维和第 `1` 维合并，此时指定 `start_dim=0, end_dim=1`：
+
+```python
+z = x.flatten(start_dim=0, end_dim=1)
+print(z)
+# tensor([[ 1,  2,  3],
+#         [ 4,  5,  6],
+#         [ 7,  8,  9],
+#         [10, 11, 12]])
+print(z.shape)
+# torch.Size([4, 3])
+```
+
+这里原来的形状是 `[2, 2, 3]`，展平后第 `0` 维和第 `1` 维合并为长度 `2×2=4`，第 `2` 维保留为 `3`。
+
+这里原来的形状是 `[2, 2, 3]`，展平后第 `1` 维和第 `2` 维合并为长度 `2×3=6`，第 `0` 维仍然保留为 `2`。这种用法常用于深度学习中的批次数据：若形状为 `[批次, 通道, 高度, 宽度]`，可以保留批次维，只展平后面的三个维度：
+
+```python
+x = torch.zeros(4, 3, 32, 32)
+y = x.flatten(start_dim=1)
+print(y.shape)
+# torch.Size([4, 3072])
+```
+
+还可以使用负数索引指定维度。例如下面只展平第 `1` 维到最后一维，效果与 `flatten(start_dim=1, end_dim=-1)` 相同：
+
+```python
+y = x.flatten(start_dim=1, end_dim=-1)
+print(y.shape)
+# torch.Size([4, 3072])
+```
+
+PyTorch 也提供函数形式 `torch.flatten(input, start_dim=0, end_dim=-1)`：
+
+```python
+y = torch.flatten(x, start_dim=1)
+print(y.shape)
+# torch.Size([4, 3072])
+```
+
+`flatten()` 的作用和指定范围后的 `reshape()` 或 `view()` 类似，但语法更适合只展平特定维度。若只展平全部维度，也可以写成 `x.reshape(-1)`。不过 `view()` 对张量的内存连续性有额外限制，`flatten()` 会根据需要处理张量布局，因此更适合直接表达展平意图。
