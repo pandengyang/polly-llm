@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" font-family="sans-serif">
+  <rect width="800" height="450" fill="white"/>
+  <text x="400" y="34" text-anchor="middle" font-size="15" fill="#000000">温度：先算 z / T 再 softmax（T = 2 与 T = 0.5）</text>
+  <text x="200" y="68" text-anchor="middle" font-size="14" fill="#000000">T = 2：logits 减半 → 更平缓</text>
+  <path d="M 200.000 90.000 A 135 135 0 0 1 334.379 212.062 L 249.770 220.208 A 50 50 0 0 0 200.000 175.000 Z" fill="#6f42c1" stroke="#ffffff" stroke-width="1"/>
+  <text x="265.89" y="152.46" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="bold" fill="#000000">瑞</text>
+  <path d="M 334.379 212.062 A 135 135 0 0 1 252.248 349.479 L 219.351 271.104 A 50 50 0 0 0 249.770 220.208 Z" fill="#1f6feb" stroke="#ffffff" stroke-width="1"/>
+  <text x="284.12" y="275.28" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="bold" fill="#000000">雪</text>
+  <path d="M 252.248 349.479 A 135 135 0 0 1 113.531 328.673 L 167.974 263.397 A 50 50 0 0 0 219.351 271.104 Z" fill="#0a8f4d" stroke="#ffffff" stroke-width="1"/>
+  <text x="185.46" y="321.92" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="bold" fill="#000000">兆</text>
+  <path d="M 113.531 328.673 A 135 135 0 0 1 65.283 216.265 L 150.105 221.765 A 50 50 0 0 0 167.974 263.397 Z" fill="#d29922" stroke="#ffffff" stroke-width="1"/>
+  <text x="109.94" y="263.65" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="bold" fill="#000000">丰</text>
+  <path d="M 65.283 216.265 A 135 135 0 0 1 113.377 121.456 L 167.917 186.650 A 50 50 0 0 0 150.105 221.765 Z" fill="#c00" stroke="#ffffff" stroke-width="1"/>
+  <text x="112.60" y="180.67" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="bold" fill="#000000">年</text>
+  <path d="M 113.377 121.456 A 135 135 0 0 1 200.000 90.000 L 200.000 175.000 A 50 50 0 0 0 167.917 186.650 Z" fill="#bf3989" stroke="#ffffff" stroke-width="1"/>
+  <text x="166.55" y="132.89" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="bold" fill="#000000">五</text>
+  <circle cx="200" cy="225" r="135" fill="none" stroke="#6f42c1" stroke-width="1.2"/>
+  <circle cx="200" cy="225" r="50" fill="none" stroke="#6f42c1" stroke-width="1.2"/>
+  <line x1="200" y1="225" x2="200" y2="118.0" stroke="#c00" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="200,106.0 192,122.0 208,122.0" fill="#c00"/>
+  <circle cx="200" cy="225" r="12" fill="#6f42c1"/>
+  <circle cx="200" cy="225" r="4.5" fill="#ffffff"/>
+  <text x="200" y="390" text-anchor="middle" font-size="12" fill="#000000">瑞 23.47% · 雪 20.20% · 兆 17.39%</text>
+  <text x="200" y="410" text-anchor="middle" font-size="11" fill="#000000">丰 14.97% · 年 12.88% · 五 11.09%</text>
+  <text x="600" y="68" text-anchor="middle" font-size="14" fill="#000000">T = 0.5：logits 翻倍 → 更尖锐</text>
+  <path d="M 600.000 90.000 A 135 135 0 0 1 630.390 356.535 L 611.256 273.717 A 50 50 0 0 0 600.000 175.000 Z" fill="#6f42c1" stroke="#ffffff" stroke-width="1"/>
+  <text x="689.42" y="214.80" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="bold" fill="#000000">瑞</text>
+  <path d="M 630.390 356.535 A 135 135 0 0 1 467.646 251.598 L 550.980 234.851 A 50 50 0 0 0 611.256 273.717 Z" fill="#1f6feb" stroke="#ffffff" stroke-width="1"/>
+  <text x="551.23" y="300.64" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="bold" fill="#000000">雪</text>
+  <path d="M 467.646 251.598 A 135 135 0 0 1 494.987 140.163 L 561.106 193.579 A 50 50 0 0 0 550.980 234.851 Z" fill="#0a8f4d" stroke="#ffffff" stroke-width="1"/>
+  <text x="512.59" y="203.55" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="bold" fill="#000000">兆</text>
+  <path d="M 494.987 140.163 A 135 135 0 0 1 546.249 101.162 L 580.092 179.134 A 50 50 0 0 0 561.106 193.579 Z" fill="#d29922" stroke="#ffffff" stroke-width="1"/>
+  <text x="545.51" y="153.37" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="bold" fill="#000000">丰</text>
+  <path d="M 546.249 101.162 A 135 135 0 0 1 580.479 91.419 L 592.770 175.525 A 50 50 0 0 0 580.092 179.134 Z" fill="#c00" stroke="#ffffff" stroke-width="1"/>
+  <text x="575.36" y="138.44" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="bold" fill="#000000">年</text>
+  <path d="M 580.479 91.419 A 135 135 0 0 1 600.000 90.000 L 600.000 175.000 A 50 50 0 0 0 592.770 175.525 Z" fill="#bf3989" stroke="#ffffff" stroke-width="1"/>
+  <text x="593.48" y="135.24" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="bold" fill="#000000">五</text>
+  <circle cx="600" cy="225" r="135" fill="none" stroke="#6f42c1" stroke-width="1.2"/>
+  <circle cx="600" cy="225" r="50" fill="none" stroke="#6f42c1" stroke-width="1.2"/>
+  <line x1="600" y1="225" x2="600" y2="118.0" stroke="#c00" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="600,106.0 592,122.0 608,122.0" fill="#c00"/>
+  <circle cx="600" cy="225" r="12" fill="#6f42c1"/>
+  <circle cx="600" cy="225" r="4.5" fill="#ffffff"/>
+  <text x="600" y="390" text-anchor="middle" font-size="12" fill="#000000">瑞 46.39% · 雪 25.46% · 兆 13.97%</text>
+  <text x="600" y="410" text-anchor="middle" font-size="11" fill="#000000">丰 7.67% · 年 4.21% · 五 2.31%</text>
+  <text x="400" y="426" text-anchor="middle" font-size="11" fill="#000000">T &gt; 1 把概率摊平（更随机）；T &lt; 1 把概率拉尖（更确定）</text>
+  <text x="400" y="443" text-anchor="middle" font-size="11" fill="#000000">看「五」的概率：T=0.5 时 2.31% → T=1 时 6.93% → T=2 时 11.09%</text>
+</svg>

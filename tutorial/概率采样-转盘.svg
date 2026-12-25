@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" font-family="sans-serif">
+  <rect width="720" height="440" fill="white"/>
+  <text x="230" y="38" text-anchor="middle" font-size="15" fill="#000000">softmax(2.1, 1.8, 1.5, 1.2, 0.9, 0.6) 的转盘</text>
+  <path d="M 230.000 80.000 A 155 155 0 0 1 373.932 292.519 L 283.859 256.523 A 58 58 0 0 0 230.000 177.000 Z" fill="#6f42c1" stroke="#ffffff" stroke-width="1"/>
+  <text x="318.18" y="175.28" text-anchor="middle" dominant-baseline="central" font-size="16" font-weight="bold" fill="#000000">瑞</text>
+  <path d="M 373.932 292.519 A 155 155 0 0 1 190.945 384.999 L 215.386 291.129 A 58 58 0 0 0 283.859 256.523 Z" fill="#1f6feb" stroke="#ffffff" stroke-width="1"/>
+  <text x="278.04" y="330.05" text-anchor="middle" dominant-baseline="central" font-size="16" font-weight="bold" fill="#000000">雪</text>
+  <path d="M 190.945 384.999 A 155 155 0 0 1 79.642 272.651 L 173.737 249.089 A 58 58 0 0 0 215.386 291.129 Z" fill="#0a8f4d" stroke="#ffffff" stroke-width="1"/>
+  <text x="154.34" y="309.95" text-anchor="middle" dominant-baseline="central" font-size="16" font-weight="bold" fill="#000000">兆</text>
+  <path d="M 79.642 272.651 A 155 155 0 0 1 97.685 154.268 L 180.488 204.791 A 58 58 0 0 0 173.737 249.089 Z" fill="#d29922" stroke="#ffffff" stroke-width="1"/>
+  <text x="124.72" y="218.95" text-anchor="middle" dominant-baseline="central" font-size="16" font-weight="bold" fill="#000000">丰</text>
+  <path d="M 97.685 154.268 A 155 155 0 0 1 164.636 94.456 L 205.541 182.409 A 58 58 0 0 0 180.488 204.791 Z" fill="#c00" stroke="#ffffff" stroke-width="1"/>
+  <text x="159.05" y="155.58" text-anchor="middle" dominant-baseline="central" font-size="16" font-weight="bold" fill="#000000">年</text>
+  <path d="M 164.636 94.456 A 155 155 0 0 1 230.000 80.000 L 230.000 177.000 A 58 58 0 0 0 205.541 182.409 Z" fill="#bf3989" stroke="#ffffff" stroke-width="1"/>
+  <text x="207.00" y="131.01" text-anchor="middle" dominant-baseline="central" font-size="16" font-weight="bold" fill="#000000">五</text>
+  <circle cx="230" cy="235" r="155" fill="none" stroke="#6f42c1" stroke-width="1.2"/>
+  <circle cx="230" cy="235" r="58" fill="none" stroke="#6f42c1" stroke-width="1.2"/>
+  <line x1="230" y1="235" x2="230" y2="108.0" stroke="#c00" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="230,96.0 222,112.0 238,112.0" fill="#c00"/>
+  <circle cx="230" cy="235" r="12" fill="#6f42c1"/>
+  <circle cx="230" cy="235" r="4.5" fill="#ffffff"/>
+  <text x="435" y="92" font-size="13" fill="#000000">词元 · logit · 概率</text>
+  <rect x="435" y="108" width="16" height="16" rx="3" fill="#6f42c1"/>
+  <text x="459" y="122" font-size="15" font-weight="bold" fill="#000000">瑞</text>
+  <text x="489" y="122" font-size="12" fill="#000000">logit 2.1</text>
+  <text x="700" y="122" text-anchor="end" font-size="13" fill="#000000">31.0508%</text>
+  <rect x="435" y="146" width="16" height="16" rx="3" fill="#1f6feb"/>
+  <text x="459" y="160" font-size="15" font-weight="bold" fill="#000000">雪</text>
+  <text x="489" y="160" font-size="12" fill="#000000">logit 1.8</text>
+  <text x="700" y="160" text-anchor="end" font-size="13" fill="#000000">23.0030%</text>
+  <rect x="435" y="184" width="16" height="16" rx="3" fill="#0a8f4d"/>
+  <text x="459" y="198" font-size="15" font-weight="bold" fill="#000000">兆</text>
+  <text x="489" y="198" font-size="12" fill="#000000">logit 1.5</text>
+  <text x="700" y="198" text-anchor="end" font-size="13" fill="#000000">17.0411%</text>
+  <rect x="435" y="222" width="16" height="16" rx="3" fill="#d29922"/>
+  <text x="459" y="236" font-size="15" font-weight="bold" fill="#000000">丰</text>
+  <text x="489" y="236" font-size="12" fill="#000000">logit 1.2</text>
+  <text x="700" y="236" text-anchor="end" font-size="13" fill="#000000">12.6243%</text>
+  <rect x="435" y="260" width="16" height="16" rx="3" fill="#c00"/>
+  <text x="459" y="274" font-size="15" font-weight="bold" fill="#000000">年</text>
+  <text x="489" y="274" font-size="12" fill="#000000">logit 0.9</text>
+  <text x="700" y="274" text-anchor="end" font-size="13" fill="#000000">9.3523%</text>
+  <rect x="435" y="298" width="16" height="16" rx="3" fill="#bf3989"/>
+  <text x="459" y="312" font-size="15" font-weight="bold" fill="#000000">五</text>
+  <text x="489" y="312" font-size="12" fill="#000000">logit 0.6</text>
+  <text x="700" y="312" text-anchor="end" font-size="13" fill="#000000">6.9284%</text>
+  <text x="360" y="425" text-anchor="middle" font-size="12" fill="#000000">扇区大小 = 概率：概率大的更容易被指针停中；argmax 永远取最大的「瑞」</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" font-family="sans-serif">
+  <rect width="720" height="440" fill="white"/>
+  <text x="230" y="38" text-anchor="middle" font-size="15" fill="#000000">Top-K（K = 3）：只保留 瑞、雪、兆 的转盘</text>
+  <path d="M 230.000 80.000 A 155 155 0 0 1 289.988 377.921 L 252.447 288.480 A 58 58 0 0 0 230.000 177.000 Z" fill="#6f42c1" stroke="#ffffff" stroke-width="1"/>
+  <text x="334.40" y="213.98" text-anchor="middle" dominant-baseline="central" font-size="16" font-weight="bold" fill="#000000">瑞</text>
+  <path d="M 289.988 377.921 A 155 155 0 0 1 75.325 224.971 L 172.122 231.247 A 58 58 0 0 0 252.447 288.480 Z" fill="#1f6feb" stroke="#ffffff" stroke-width="1"/>
+  <text x="168.20" y="321.74" text-anchor="middle" dominant-baseline="central" font-size="16" font-weight="bold" fill="#000000">雪</text>
+  <path d="M 75.325 224.971 A 155 155 0 0 1 230.000 80.000 L 230.000 177.000 A 58 58 0 0 0 172.122 231.247 Z" fill="#0a8f4d" stroke="#ffffff" stroke-width="1"/>
+  <text x="157.17" y="157.29" text-anchor="middle" dominant-baseline="central" font-size="16" font-weight="bold" fill="#000000">兆</text>
+  <circle cx="230" cy="235" r="155" fill="none" stroke="#6f42c1" stroke-width="1.2"/>
+  <circle cx="230" cy="235" r="58" fill="none" stroke="#6f42c1" stroke-width="1.2"/>
+  <line x1="230" y1="235" x2="230" y2="108.0" stroke="#c00" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="230,96.0 222,112.0 238,112.0" fill="#c00"/>
+  <circle cx="230" cy="235" r="12" fill="#6f42c1"/>
+  <circle cx="230" cy="235" r="4.5" fill="#ffffff"/>
+  <text x="435" y="92" font-size="13" fill="#000000">保留的 3 个（重新归一化）</text>
+  <rect x="435" y="108" width="16" height="16" rx="3" fill="#6f42c1"/>
+  <text x="459" y="122" font-size="15" font-weight="bold" fill="#000000">瑞</text>
+  <text x="489" y="122" font-size="12" fill="#000000">logit 2.1</text>
+  <text x="700" y="122" text-anchor="end" font-size="13" fill="#000000">43.6752%</text>
+  <rect x="435" y="146" width="16" height="16" rx="3" fill="#1f6feb"/>
+  <text x="459" y="160" font-size="15" font-weight="bold" fill="#000000">雪</text>
+  <text x="489" y="160" font-size="12" fill="#000000">logit 1.8</text>
+  <text x="700" y="160" text-anchor="end" font-size="13" fill="#000000">32.3554%</text>
+  <rect x="435" y="184" width="16" height="16" rx="3" fill="#0a8f4d"/>
+  <text x="459" y="198" font-size="15" font-weight="bold" fill="#000000">兆</text>
+  <text x="489" y="198" font-size="12" fill="#000000">logit 1.5</text>
+  <text x="700" y="198" text-anchor="end" font-size="13" fill="#000000">23.9694%</text>
+  <text x="435" y="262" font-size="13" fill="#000000">已剔除（概率置 0）</text>
+  <rect x="435" y="278" width="16" height="16" rx="3" fill="#cccccc"/>
+  <text x="459" y="292" font-size="15" fill="#000000" text-decoration="line-through">丰</text>
+  <text x="489" y="292" font-size="12" fill="#000000">logit 1.2</text>
+  <rect x="435" y="310" width="16" height="16" rx="3" fill="#cccccc"/>
+  <text x="459" y="324" font-size="15" fill="#000000" text-decoration="line-through">年</text>
+  <text x="489" y="324" font-size="12" fill="#000000">logit 0.9</text>
+  <rect x="435" y="342" width="16" height="16" rx="3" fill="#cccccc"/>
+  <text x="459" y="356" font-size="15" fill="#000000" text-decoration="line-through">五</text>
+  <text x="489" y="356" font-size="12" fill="#000000">logit 0.6</text>
+  <text x="360" y="425" text-anchor="middle" font-size="12" fill="#000000">Top-K 先把尾巴砍掉，再在留下的 K 个里按概率抽</text>
+</svg>

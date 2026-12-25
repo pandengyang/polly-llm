@@ -2,7 +2,7 @@
   <title id="title">自然对数曲线 y = ln(p)</title>
   <desc id="description">横轴为 p，位于 y 等于 0；自然对数曲线在 p 小于 1 时位于横轴下方，在 p 等于 1 时与横轴相交。</desc>
   <rect width="720" height="390" fill="white"/>
-  <text x="360" y="25" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#222">自然对数曲线 y = ln(p)</text>
+  <text x="360" y="25" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#000000">自然对数曲线 y = ln(p)</text>
 
   <g stroke="#e5e7eb" stroke-width="1">
     <line x1="80" y1="70" x2="610" y2="70"/>
@@ -19,13 +19,13 @@
     <line x1="80" y1="55" x2="80" y2="325"/>
   </g>
   <g font-family="sans-serif" font-size="13" fill="#333" text-anchor="end">
-    <text x="70" y="75">0</text>
-    <text x="70" y="115">-0.5</text>
-    <text x="70" y="155">-1.0</text>
-    <text x="70" y="195">-1.5</text>
-    <text x="70" y="235">-2.0</text>
-    <text x="70" y="275">-2.5</text>
-    <text x="70" y="315">-3.0</text>
+    <text x="70" y="75" fill="#000000">0</text>
+    <text x="70" y="115" fill="#000000">-0.5</text>
+    <text x="70" y="155" fill="#000000">-1.0</text>
+    <text x="70" y="195" fill="#000000">-1.5</text>
+    <text x="70" y="235" fill="#000000">-2.0</text>
+    <text x="70" y="275" fill="#000000">-2.5</text>
+    <text x="70" y="315" fill="#000000">-3.0</text>
   </g>
   <g stroke="#333" stroke-width="1">
     <line x1="80" y1="70" x2="80" y2="76"/>
@@ -41,20 +41,20 @@
     <line x1="610" y1="70" x2="610" y2="76"/>
   </g>
   <g font-family="sans-serif" font-size="12" fill="#333" text-anchor="middle">
-    <text x="80" y="95">0</text>
-    <text x="133" y="95">0.1</text>
-    <text x="186" y="95">0.2</text>
-    <text x="239" y="95">0.3</text>
-    <text x="292" y="95">0.4</text>
-    <text x="345" y="95">0.5</text>
-    <text x="398" y="95">0.6</text>
-    <text x="451" y="95">0.7</text>
-    <text x="504" y="95">0.8</text>
-    <text x="557" y="95">0.9</text>
-    <text x="610" y="95">1.0</text>
+    <text x="80" y="95" fill="#000000">0</text>
+    <text x="133" y="95" fill="#000000">0.1</text>
+    <text x="186" y="95" fill="#000000">0.2</text>
+    <text x="239" y="95" fill="#000000">0.3</text>
+    <text x="292" y="95" fill="#000000">0.4</text>
+    <text x="345" y="95" fill="#000000">0.5</text>
+    <text x="398" y="95" fill="#000000">0.6</text>
+    <text x="451" y="95" fill="#000000">0.7</text>
+    <text x="504" y="95" fill="#000000">0.8</text>
+    <text x="557" y="95" fill="#000000">0.9</text>
+    <text x="610" y="95" fill="#000000">1.0</text>
   </g>
-  <text x="350" y="120" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">p</text>
-  <text x="20" y="190" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333" transform="rotate(-90 20 190)">ln(p)</text>
+  <text x="350" y="120" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#000000">p</text>
+  <text x="20" y="190" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#000000" transform="rotate(-90 20 190)">ln(p)</text>
 
   <polyline
     points="107,310 133,254 160,222 186,199 213,181 239,166 266,154 292,143 319,134 345,126 372,118 398,111 425,105 451,99 478,93 504,88 531,83 557,78 584,74 610,70"
