@@ -63,12 +63,6 @@ class CausalAttention(nn.Module):
 
 class MultiHeadAttention(nn.Module):
     def __init__(
-        # dim_in：输入词元表示的特征维度，与原始嵌入维度相同。
-        # dim_out：每个注意力头输出的特征维度。
-        # context_length：因果掩码支持的最大序列长度。
-        # dropout：每个注意力头内部丢弃注意力权重的概率。
-        # num_heads：并行计算的因果注意力头数量。
-        # qkv_bias：是否让每个注意力头的 Query、Key、Value 投影使用偏置项。
         self,
         dim_in,
         dim_out,
@@ -77,23 +71,38 @@ class MultiHeadAttention(nn.Module):
         num_heads,
         qkv_bias=False,
     ):
-        super().__init__()  # 调用 nn.Module 初始化方法，注册和管理后续保存的子模块。
+        # dim_in：输入词元向量的特征维度（本项目中等于模型宽度 emb_dim）。
+        # dim_out：多头注意力层的总输出维度（调用方按模型宽度 emb_dim 传入）。
+        # context_length：因果掩码支持的最大序列长度。
+        # dropout：每个注意力头内部注意力权重的丢弃概率。
+        # num_heads：并行注意力头的数量。
+        # qkv_bias：Q、K、V 与输出投影是否使用偏置（本项目配置为 False，与笔记纯矩阵公式一致）。
+        super().__init__()
 
-        # ModuleList 是 PyTorch 用于保存多个子模块的容器，内部模块会被正确注册为模型参数。
+        # 总宽度必须能被头数整除；dim_out 是“所有头拼接后再经 W^O”的宽度，
+        # 因此每个头只负责 dim_out // num_heads 维，即笔记中的 d_k=d_v。
+        if dim_out % num_heads != 0:
+            raise ValueError(
+                f"dim_out={dim_out} 必须能被 num_heads={num_heads} 整除。"
+            )
+        self.num_heads = num_heads
+        head_dim = dim_out // num_heads
+
+        # 直接复用单头因果注意力：每个头独立的 Q/K/V 投影、因果掩码、sqrt(d_k) 缩放与
+        # 注意力 dropout 都已在 CausalAttention 中实现，这里只需为每个头传入更小的 head_dim。
         self.heads = nn.ModuleList(
             [
-                # 为每个注意力头创建一个独立的 CausalAttention 实例。
-                # 独立实例会拥有独立的 Query、Key、Value 权重，因此各头可学习不同的关注模式。
-                CausalAttention(dim_in, dim_out, context_length, dropout, qkv_bias)
-                # num_heads 控制列表中创建的 CausalAttention 实例数量。
+                CausalAttention(dim_in, head_dim, context_length, dropout, qkv_bias)
                 for _ in range(num_heads)
             ]
         )
 
-    def forward(self, x):  # 接收输入张量 x，并在所有注意力头上执行并行式前向计算。
-        # 列表推导式依次调用每个注意力头的 forward 方法：
-        # 每个 head(x) 返回形状为 [batch_size, num_tokens, dim_out] 的上下文张量。
-        # torch.cat沿最后一个特征维度拼接所有头的输出：
-        # 最终形状为 [batch_size, num_tokens, dim_out * num_heads]。
-        # dim=-1 等价于 dim=2，表示把拼接位置设置在最后一个维度。
-        return torch.cat([head(x) for head in self.heads], dim=-1)
+        # 拼接宽度为 num_heads * head_dim = dim_out；输出投影 W^O 把各头结果融合回模型宽度。
+        self.out_proj = nn.Linear(dim_out, dim_out, bias=qkv_bias)
+
+    def forward(self, x):
+        # 每个 head 输出 [batch_size, num_tokens, head_dim]，
+        # 沿最后一维拼接成 [batch_size, num_tokens, dim_out]。
+        context_vec = torch.cat([head(x) for head in self.heads], dim=-1)
+        # 经 W^O 输出投影，形状仍为 [batch_size, num_tokens, dim_out]，可直接与残差相加。
+        return self.out_proj(context_vec)
